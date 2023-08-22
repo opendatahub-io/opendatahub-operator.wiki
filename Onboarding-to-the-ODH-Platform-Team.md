@@ -1,4 +1,4 @@
-Scope 
-Learning resources
-Communication Channels
-Platform SIG
+* What we do? (Scope) 
+* Getting started (Learning resources)
+* Communication Channels
+* Platform SIG
