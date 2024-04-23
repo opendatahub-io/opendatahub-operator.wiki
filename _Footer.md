@@ -1,5 +1,4 @@
 ### How to cleanup ODH installation?
-
 There are two approaches to cleanup ODH resources-
 
 **Approach 1: Manually Delete Operands**
