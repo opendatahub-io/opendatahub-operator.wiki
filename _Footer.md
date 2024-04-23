@@ -3,6 +3,7 @@
 There are two approaches to cleanup ODH resources-
 
 **Approach 1: Manually Delete Operands**
+
 ```
 oc delete dsc default-dsc
 oc delete dsci default-dsci
