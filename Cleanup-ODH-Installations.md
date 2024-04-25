@@ -7,6 +7,12 @@ There are two approaches to cleanup ODH resources-
 oc delete dsc default-dsc
 oc delete dsci default-dsci
 ```
+
+Note, if DSCI or DSC are stuck after deletion, remove finalizers to proceed.
+```
+oc patch dsci/default-dsci -p '{"metadata":{"finalizers":[]}}' --type=merge
+oc patch dsc/default-dsc -p '{"metadata":{"finalizers":[]}}' --type=merge
+```
 Once operands are deleted, uninstall ODH Operator
 
 
