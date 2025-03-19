@@ -6,6 +6,7 @@ There are two approaches to cleanup ODH resources-
 ```
 oc delete dsc default-dsc
 oc delete dsci default-dsci
+oc delete auth auth
 ```
 
 Note, if DSCI or DSC are stuck after deletion, remove finalizers to proceed.
